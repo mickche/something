@@ -2,7 +2,7 @@
 # discount_dorrstas
 
 
-def mag(text,discount_trashhold=500,discount=0.1) -> dict[str]:
+def market(text,discount_trashhold=500,discount=0.1) -> dict[str]:
     # print(text,discount_trashhold,discount)
     cart = dict()
 
@@ -38,7 +38,7 @@ def mag(text,discount_trashhold=500,discount=0.1) -> dict[str]:
     # print(f"items:{items}\n\ntotal:{total}\n\ndiscount:{discount}\n\nto_pay:{to_pay}\n\nmost_expensive:{most_item}\n")
 
     result = {"items":items, "total":f"{total:.2f}", "discount":f"{discount:.2f}","to_pay":f"{to_pay:.2f}", "most_expensive":most_item}
-    print(result)
+    return result
 # =====================================
 
 
@@ -46,5 +46,5 @@ def mag(text,discount_trashhold=500,discount=0.1) -> dict[str]:
 
     # print(res_d)
 
-mag(" milk:55, grape:5")
+print(market(" milk:55, grape:5"))
 
